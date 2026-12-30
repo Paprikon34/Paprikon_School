@@ -1,8 +1,8 @@
 {
-    "last_updated": "2026-12-28T05:17:23.826863",
+    "last_updated": "2026-12-30T18:58:48.338416",
     "project_count": 8,
     "total_directories": 14,
-    "repo_size_kb": 21454.0,
+    "repo_size_kb": 21454.01,
     "file_counts": {
         ".md": 12,
         ".txt": 2,
@@ -29,35 +29,35 @@
             "project": "03_poke_lib",
             "lines": 552173,
             "size_kb": 11528.66,
-            "modified": 1798435043.025153
+            "modified": 1798657128.0185194
         },
         {
             "file": "pokedex_gui.py",
             "project": "03_poke_lib",
             "lines": 833,
             "size_kb": 33.87,
-            "modified": 1798435043.005153
+            "modified": 1798657127.9925196
         },
         {
             "file": "update_stats.py",
             "project": "08_repo_analytics",
             "lines": 513,
             "size_kb": 23.37,
-            "modified_date": "28.12.2026 05:17"
+            "modified_date": "30.12.2026 18:58"
         },
         {
             "file": "fetch_pokedata.py",
             "project": "03_poke_lib",
             "lines": 452,
             "size_kb": 17.27,
-            "modified": 1798435043.005153
+            "modified": 1798657127.9915197
         },
         {
             "file": "main.py",
             "project": "01_kamen_nuzky_papir",
             "lines": 379,
             "size_kb": 17.52,
-            "modified": 1798435042.9911528
+            "modified": 1798657127.9745197
         }
     ],
     "project_details": {
@@ -159,40 +159,40 @@
             "project": "root",
             "lines": 41,
             "size_kb": 2.77,
-            "modified_date": "28.12.2026 05:17"
+            "modified_date": "30.12.2026 18:58"
         },
         {
             "file": "README.md",
             "project": "root",
             "lines": 78,
             "size_kb": 4.5,
-            "modified_date": "28.12.2026 05:17"
+            "modified_date": "30.12.2026 18:58"
         },
         {
             "file": "hodnocení.md",
             "project": "root",
             "lines": 43,
             "size_kb": 4.35,
-            "modified_date": "28.12.2026 05:17"
+            "modified_date": "30.12.2026 18:58"
         },
         {
             "file": "requirements.txt",
             "project": "root",
             "lines": 8,
             "size_kb": 0.07,
-            "modified_date": "28.12.2026 05:17"
+            "modified_date": "30.12.2026 18:58"
         },
         {
             "file": "update_stats.py",
             "project": "08_repo_analytics",
             "lines": 513,
             "size_kb": 23.37,
-            "modified_date": "28.12.2026 05:17"
+            "modified_date": "30.12.2026 18:58"
         }
     ],
     "total_commits": 1,
     "active_days": 1,
-    "last_commit_date": "2026-12-25T05:34:14+00:00",
+    "last_commit_date": "2026-12-28T05:17:23+00:00",
     "last_commit_message": "Aktualizována analytika repozitáře (automatický report)",
     "last_commit_author": "Repo Bot",
     "weekly_compliance": {
