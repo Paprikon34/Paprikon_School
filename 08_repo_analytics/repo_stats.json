@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-30T18:58:48.338416",
+    "last_updated": "2027-01-01T06:19:06.505330",
     "project_count": 8,
     "total_directories": 14,
     "repo_size_kb": 21454.01,
@@ -7,16 +7,16 @@
         ".md": 12,
         ".txt": 2,
         ".py": 7,
-        ".cpp": 7,
         ".json": 4,
+        ".cpp": 7,
         ".h": 3
     },
     "lines_by_extension": {
         ".md": 773,
         ".txt": 12,
         ".py": 2620,
-        ".cpp": 717,
         ".json": 552649,
+        ".cpp": 717,
         ".h": 132
     },
     "total_code_lines": 3469,
@@ -29,35 +29,35 @@
             "project": "03_poke_lib",
             "lines": 552173,
             "size_kb": 11528.66,
-            "modified": 1798657128.0185194
+            "modified": 1798784346.2006369
         },
         {
             "file": "pokedex_gui.py",
             "project": "03_poke_lib",
             "lines": 833,
             "size_kb": 33.87,
-            "modified": 1798657127.9925196
+            "modified": 1798784346.172637
         },
         {
             "file": "update_stats.py",
             "project": "08_repo_analytics",
             "lines": 513,
             "size_kb": 23.37,
-            "modified_date": "30.12.2026 18:58"
+            "modified": 1798784346.2087553
         },
         {
             "file": "fetch_pokedata.py",
             "project": "03_poke_lib",
             "lines": 452,
             "size_kb": 17.27,
-            "modified": 1798657127.9915197
+            "modified": 1798784346.172637
         },
         {
             "file": "main.py",
             "project": "01_kamen_nuzky_papir",
             "lines": 379,
             "size_kb": 17.52,
-            "modified": 1798657127.9745197
+            "modified": 1798784346.153637
         }
     ],
     "project_details": {
@@ -69,6 +69,14 @@
             "size_kb": 5.28,
             "has_doc": true
         },
+        "03_poke_lib": {
+            "file_count": 6,
+            "code_lines": 1428,
+            "doc_lines": 95,
+            "data_lines": 552173,
+            "size_kb": 11588.27,
+            "has_doc": true
+        },
         "04_banking_simulator": {
             "file_count": 2,
             "code_lines": 127,
@@ -77,20 +85,12 @@
             "size_kb": 6.58,
             "has_doc": true
         },
-        "02_web_scraper_ai": {
-            "file_count": 3,
-            "code_lines": 288,
-            "doc_lines": 72,
-            "data_lines": 4,
-            "size_kb": 15.37,
-            "has_doc": true
-        },
-        "08_repo_analytics": {
-            "file_count": 4,
-            "code_lines": 513,
-            "doc_lines": 168,
-            "data_lines": 205,
-            "size_kb": 36.87,
+        "06_prevod_znaku_ascii": {
+            "file_count": 2,
+            "code_lines": 46,
+            "doc_lines": 42,
+            "data_lines": 0,
+            "size_kb": 2.91,
             "has_doc": true
         },
         "07_library_management_system": {
@@ -101,6 +101,14 @@
             "size_kb": 24.89,
             "has_doc": true
         },
+        "02_web_scraper_ai": {
+            "file_count": 3,
+            "code_lines": 288,
+            "doc_lines": 72,
+            "data_lines": 4,
+            "size_kb": 15.37,
+            "has_doc": true
+        },
         "01_kamen_nuzky_papir": {
             "file_count": 2,
             "code_lines": 379,
@@ -109,20 +117,12 @@
             "size_kb": 23.91,
             "has_doc": true
         },
-        "03_poke_lib": {
-            "file_count": 6,
-            "code_lines": 1428,
-            "doc_lines": 95,
-            "data_lines": 552173,
-            "size_kb": 11588.27,
-            "has_doc": true
-        },
-        "06_prevod_znaku_ascii": {
-            "file_count": 2,
-            "code_lines": 46,
-            "doc_lines": 42,
-            "data_lines": 0,
-            "size_kb": 2.91,
+        "08_repo_analytics": {
+            "file_count": 4,
+            "code_lines": 513,
+            "doc_lines": 168,
+            "data_lines": 205,
+            "size_kb": 36.88,
             "has_doc": true
         }
     },
@@ -155,44 +155,44 @@
     "average_code_doc_lines": 146.3,
     "recently_modified_files": [
         {
-            "file": "pozadavky.md",
-            "project": "root",
-            "lines": 41,
-            "size_kb": 2.77,
-            "modified_date": "30.12.2026 18:58"
-        },
-        {
-            "file": "README.md",
-            "project": "root",
-            "lines": 78,
-            "size_kb": 4.5,
-            "modified_date": "30.12.2026 18:58"
-        },
-        {
             "file": "hodnocení.md",
             "project": "root",
             "lines": 43,
             "size_kb": 4.35,
-            "modified_date": "30.12.2026 18:58"
+            "modified_date": "01.01.2027 06:19"
         },
         {
             "file": "requirements.txt",
             "project": "root",
             "lines": 8,
             "size_kb": 0.07,
-            "modified_date": "30.12.2026 18:58"
+            "modified_date": "01.01.2027 06:19"
         },
         {
-            "file": "update_stats.py",
+            "file": "pozadavky.md",
+            "project": "root",
+            "lines": 41,
+            "size_kb": 2.77,
+            "modified_date": "01.01.2027 06:19"
+        },
+        {
+            "file": "README.md",
+            "project": "root",
+            "lines": 78,
+            "size_kb": 4.5,
+            "modified_date": "01.01.2027 06:19"
+        },
+        {
+            "file": "repo_stats.json",
             "project": "08_repo_analytics",
-            "lines": 513,
-            "size_kb": 23.37,
-            "modified_date": "30.12.2026 18:58"
+            "lines": 205,
+            "size_kb": 5.32,
+            "modified_date": "01.01.2027 06:19"
         }
     ],
     "total_commits": 1,
     "active_days": 1,
-    "last_commit_date": "2026-12-28T05:17:23+00:00",
+    "last_commit_date": "2026-12-30T18:58:48+00:00",
     "last_commit_message": "Aktualizována analytika repozitáře (automatický report)",
     "last_commit_author": "Repo Bot",
     "weekly_compliance": {
